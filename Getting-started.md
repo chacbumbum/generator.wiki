@@ -1,6 +1,6 @@
 ### Install
 ```shell
-    composer require qsoft/generator:dev-master
+    composer require qsoft/generator
 ```
 ### Provider
 ```php
