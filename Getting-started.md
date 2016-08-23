@@ -13,7 +13,7 @@
 ```
 ### Publish config
 ```shell
-    php artisan vendor:publish
+    php artisan vendor:publish --provider="Qsoft\Generator\GeneratorServiceProvider"
 ```
 ### Config
 `qsoft-generator.php`
