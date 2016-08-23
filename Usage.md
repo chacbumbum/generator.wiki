@@ -1,0 +1,16 @@
+### GUI generator
+TL;DR
+
+### Schema generator
+
+Syntax
+```shell
+    field_1:option1(value):option2(value),
+    field2:option1(value):option2(value)
+```
+Example
+```shell
+   name:string(50):nullable,
+   username:string(50):unique,
+   status:boolean:default(true)
+```
