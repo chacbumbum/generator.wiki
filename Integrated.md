@@ -1,5 +1,5 @@
 ### Server API
-* Copy migration to migrations folder
+* Copy migration file to migrations folder
 * Copy Controller file to `app/Http/Controller/Generator`
 * Copy Model file to `app/Model`
 * Copy content from `routes.php` to `app/Http/routes.php`
