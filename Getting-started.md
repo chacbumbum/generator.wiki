@@ -16,7 +16,7 @@
     php artisan vendor:publish --provider="Qsoft\Generator\GeneratorServiceProvider"
 ```
 ### Config
-`qsoft-generator.php`
+`config/qsoft-generator.php`
 ```php
     /**
      *
@@ -25,5 +25,15 @@
      */
     'url'                => 'generator',
 ```
-
+`app/Http/Middleware/VerifyCsrfToken.php`
+```php
+    /**
+     * The URIs that should be excluded from CSRF verification.
+     *
+     * @var array
+     */
+    protected $except = [
+        '/api/*',
+    ];
+```
 
